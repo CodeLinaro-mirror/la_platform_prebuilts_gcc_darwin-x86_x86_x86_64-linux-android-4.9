@@ -6,7 +6,7 @@
 OUTPUT_FORMAT("a.out-i386-linux", "a.out-i386-linux",
 	      "a.out-i386-linux")
 OUTPUT_ARCH(i386)
-SEARCH_DIR("=/tmp/0efb08cea2bfaf7e8b2dd2d612423fe3/i386-linux-androidaout/lib");
+SEARCH_DIR("=/tmp/0fe86a71df169d70953725703f46cac3/i386-linux-androidaout/lib");
 PROVIDE (__stack = 0);
 SECTIONS
 {
